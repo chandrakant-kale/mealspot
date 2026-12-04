@@ -26,6 +26,8 @@ export default function Home() {
                         <Link>Contact us</Link>
                     </div>
 
+                <button className='rounded-2xl px-5 bg-white text-black flex justify-center item-center py-2 font-bold'
+                >Rgister</button>
 
                 </nav>
             </header>
